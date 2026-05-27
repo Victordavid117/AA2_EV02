@@ -1,0 +1,3 @@
+com\mycompany\inicio_session\JakartaRestConfiguration.class
+com\mycompany\inicio_session\Serviets\LoginServlet.class
+com\mycompany\inicio_session\resources\JakartaEE10Resource.class
